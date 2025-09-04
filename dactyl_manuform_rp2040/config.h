@@ -1,0 +1,25 @@
+#pragma once
+
+#define DIODE_DIRECTION COL2ROW
+
+#define SERIAL_USART_FULL_DUPLEX
+
+#define SERIAL_USART_TX_PIN GP0
+#define SERIAL_USART_RX_PIN GP1
+
+#define RP2040_BOOTLOADER_DOUBLE_TAP_RESET
+#define EE_HANDS
+
+// Joystick axis pin mapping
+//#define ANALOG_JOYSTICK_X_AXIS_PIN GP26
+//#define ANALOG_JOYSTICK_Y_AXIS_PIN GP27
+
+// Joystick ADC range & deadzone tuning
+//#define ANALOG_JOYSTICK_AXIS_MIN 0
+//#define ANALOG_JOYSTICK_AXIS_MAX 1023
+//#define ANALOG_JOYSTICK_DEADZONE 100
+
+// Mouse speed tuning
+//#define ANALOG_JOYSTICK_SPEED_REGULAR 8
+//#define ANALOG_JOYSTICK_SPEED_SLOW 4
+//#define ANALOG_JOYSTICK_SPEED_FAST 16
